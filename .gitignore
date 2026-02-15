@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+dist/
+dist-ssr/
+build/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+nul
+
+# Local env files
+.env
+.env.local
+.env.*.local
+
+# Misc
+.claude/
+.output.txt
